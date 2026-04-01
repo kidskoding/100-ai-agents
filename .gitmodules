@@ -1,0 +1,45 @@
+[submodule "cfo-liquidity-agent"]
+	path = cfo-liquidity-agent
+	url = git@github.com:kidskoding/cfo-liquidity-agent.git
+[submodule "ev-battery-agent"]
+	path = ev-battery-agent
+	url = git@github.com:kidskoding/ev-battery-agent.git
+[submodule "f1-strategist.ai"]
+	path = f1-strategist.ai
+	url = git@github.com:OpenAgents-Illinois/f1-strategist.ai.git
+[submodule "gopherclaw"]
+	path = gopherclaw
+	url = git@github.com:kidskoding/gopherclaw.git
+[submodule "illini-intel"]
+	path = illini-intel
+	url = https://github.com/kidskoding/illini-intel.git
+[submodule "logicast-ai-intelligent-supply-chain-monitor"]
+	path = logicast-ai-intelligent-supply-chain-monitor
+	url = git@github.com:kidskoding/logicast-ai-intelligent-supply-chain-monitor.git
+[submodule "market-pulse"]
+	path = market-pulse
+	url = git@github.com:OpenAgents-Illinois/market-pulse.git
+[submodule "music-agent"]
+	path = music-agent
+	url = git@github.com:kidskoding/music-agent.git
+[submodule "open-agents-template"]
+	path = open-agents-template
+	url = git@github.com:OpenAgents-Illinois/open-agents-template.git
+[submodule "personal-finance-agent"]
+	path = personal-finance-agent
+	url = git@github.com:kidskoding/personal-finance-agent.git
+[submodule "pipepilot"]
+	path = pipepilot
+	url = git@github.com:kidskoding/pipepilot.git
+[submodule "pm-ai-agent"]
+	path = pm-ai-agent
+	url = git@github.com:kidskoding/pm-ai-agent.git
+[submodule "smart-gRPC"]
+	path = smart-gRPC
+	url = git@github.com:kidskoding/smart-gRPC.git
+[submodule "soul-sync"]
+	path = soul-sync
+	url = git@github.com:kidskoding/soul-sync.git
+[submodule "supplyscout-ai-procurement-agent"]
+	path = supplyscout-ai-procurement-agent
+	url = git@github.com:kidskoding/cf_ai_procurement_agent.git
